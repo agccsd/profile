@@ -1,0 +1,20 @@
+// Q.1 Create a react application that displays your name, a short bio, and an image and description of your profile.
+
+import React from "react";
+
+function LoginForm() {
+  return (
+    <div>
+      <h2>My Profile</h2>
+      <img src="profile.jpg" alt="Profile" width="150" height="150" />
+      <h3>Name: Your Name</h3>
+      <h3>Bio: Student</h3>
+      <p>
+        I am a Computer Science student.
+        I am interested in programming and web development.
+      </p>
+    </div>
+  );
+}
+
+export default LoginForm;
